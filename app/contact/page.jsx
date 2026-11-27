@@ -179,9 +179,9 @@ export default async function ContactPage() {
               <div className="contact__map">
                 <iframe
                   title={`Carte — ${VENUE_NAME}, ${fullAddress}`}
-                  src={`https://maps.google.com/maps?q=${STUDIO_GEO.lat},${STUDIO_GEO.lng}&z=17&hl=fr&output=embed`}
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1271.8991411826946!2d3.901864969716165!3d43.63027916889546!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12b6a5c28f7e7c93%3A0x5abe5ddc9e9f6649!2sPencilsline%20Tattoo%20Montpellier%20%E2%80%93%20Alexandra%20Tatouage%20graphique%2C%20brush%2C%20fineline%20%26%20inspiration%20japonaise!5e1!3m2!1sfr!2sus!4v1795795067369!5m2!1sfr!2sus"
                   loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
+                  referrerPolicy="strict-origin-when-cross-origin"
                   allowFullScreen
                 />
               </div>
