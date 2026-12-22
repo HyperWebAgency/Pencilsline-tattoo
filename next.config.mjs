@@ -47,6 +47,12 @@ const nextConfig = {
   },
 
   images: {
+    // Serve photos as uploaded, without Vercel's resizing: the Hobby quota
+    // (5K/month, shared by all our sites) ran out in Dec. 2026 and photos
+    // failed with a 402. The admin already shrinks uploads to WebP. The
+    // settings below only matter if this line is removed.
+    unoptimized: true,
+
     // Keep optimized images 31 days, not the 4-hour default. Supabase serves
     // them with max-age=3600, so each width was re-transformed (and billed
     // against Vercel's 5K/month Hobby quota) every few hours. Safe because
